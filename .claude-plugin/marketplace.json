@@ -7,14 +7,9 @@
   },
   "plugins": [
     {
-      "name": "figma-designer",
-      "source": "./skills/figma-designer",
-      "description": "Figma design workflows and design systems."
-    },
-    {
-      "name": "landing-page-design",
-      "source": "./skills/landing-page-design",
-      "description": "Conversion-focused landing page design workflows."
+      "name": "ai-design-skills",
+      "source": "./",
+      "description": "Unified Figma design and landing page design skills, with all original files preserved."
     }
   ]
 }
