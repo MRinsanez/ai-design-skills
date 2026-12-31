@@ -1,0 +1,8 @@
+{
+  "name": "figma-designer",
+  "version": "1.0.0",
+  "description": "Original figma-designer skill from elayadesign/ai-design-skills.",
+  "skills": [
+    "./"
+  ]
+}
