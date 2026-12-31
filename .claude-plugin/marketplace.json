@@ -1,0 +1,20 @@
+{
+  "name": "mrinsanez-ai-design-skills",
+  "description": "Marketplace packaging of elayadesign's original AI design skills, with all original files preserved.",
+  "owner": {
+    "name": "MRinsanez",
+    "url": "https://github.com/MRinsanez"
+  },
+  "plugins": [
+    {
+      "name": "figma-designer",
+      "source": "./skills/figma-designer",
+      "description": "Figma design workflows and design systems."
+    },
+    {
+      "name": "landing-page-design",
+      "source": "./skills/landing-page-design",
+      "description": "Conversion-focused landing page design workflows."
+    }
+  ]
+}
