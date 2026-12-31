@@ -1,0 +1,13 @@
+{
+  "name": "ai-design-skills",
+  "version": "1.0.0",
+  "description": "Unified Figma designer and landing page design skills.",
+  "author": {
+    "name": "elayadesign (original skills); MRinsanez (marketplace packaging)"
+  },
+  "repository": "https://github.com/MRinsanez/ai-design-skills",
+  "skills": [
+    "./skills/figma-designer",
+    "./skills/landing-page-design"
+  ]
+}
